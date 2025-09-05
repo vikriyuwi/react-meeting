@@ -78,8 +78,3 @@ Example API response:
 ## Reference
 
 * [Zoom Meetings SDK React Sample](https://github.com/zoom/meetingsdk-react-sample)
-
-```
-
-I can also make an **enhanced version** with sections like **Project Flow, Screenshots, and Troubleshooting** so it looks more professional if you want. Do you want me to do that too?
-```
